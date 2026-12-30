@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+.booking-form {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: beige;
+}
+.booking-form input{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: skyblue;
+}
+.booking-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+}

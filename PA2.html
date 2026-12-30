@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking Form</title>
+    <link rel="stylesheet" href="PA2.css">
+</head>
+<body>
+    
+    <div class="booking-form">
+        <h3 align="center">Hotel Room Booking Form</h3>
+        <label for="name">Guest Name:</label>
+        <input type="text" id="name" name="username" placeholder="Enter your name" minlength="4" required>
+
+        <br/>
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="johndoe@example.com" minlength="10" required>
+
+        <br/>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="9180808040" minlength="10" required>
+
+        <br/>
+        <label for="pin">Pincode:</label>
+        <input type="text" id="pin" name="pincode" placeholder="123456" minlength="6" maxlength="6" required>
+
+        <br/>
+        <label for="guest">No. of Guests:</label>
+        <input type="number" id="guest" name="guest_count" placeholder="Enter number of guests" min="1" required>
+
+        <br/>
+        <label>Booking Rules:</label>
+        <input type="checkbox" id="rules" name="rules" required>
+        <p>I agree to the booking rules and terms.</p>
+
+        <button type="submit">Book Now</button>
+    </div>
+</body>
+</html>
