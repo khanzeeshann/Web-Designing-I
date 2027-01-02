@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product - ZeeCart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- navigation bar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">ZeeCart</a>
+    <input type="checkbox" id="menu">
+    <label for="menu" class="hamburger">&#9776;</label>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="login.html">Login</a>
+      <a href="cart.html">Cart</a>
+    </div>
+  </nav>
+  <main class="product">
+    <div><img src="images/tshirt.jpg" alt="Cotton T-Shirt"></div>
+    <div>
+      <h1>Cotton T-Shirt</h1>
+      <p class="price">&#8377;799</p>
+      <p>Soft, breathable cotton. Regular fit.</p>
+      <form action="cart.html">
+        <label for="size">Size</label>
+        <select id="size"><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+        <button class="btn">Add to Cart</button>
+      </form>
+    </div>
+  </main>
+  <!-- footer -->
+  <footer>&copy; 2026 ZeeCart. Made for Web Designing Workshop (25VA151).</footer>
+</body>
+</html>
